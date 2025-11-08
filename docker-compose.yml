@@ -1,0 +1,12 @@
+version: "3.8"
+services:
+  db:
+    image: postgres:15
+    container_name: cmw_postgres
+    environment:
+      POSTGRES_USER: cmw
+      POSTGRES_PASSWORD: cmw123
+      POSTGRES_DB: cmwdb
+    ports:
+      - "5432:5432"
+
